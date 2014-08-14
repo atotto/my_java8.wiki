@@ -1,4 +1,4 @@
-Reactive Programming
+
 
 参考資料:
 
