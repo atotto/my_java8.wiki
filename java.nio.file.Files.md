@@ -8,7 +8,7 @@ public static Stream<Path> list(Path dir)
                          throws IOException
 ```
 
-ディレクトの一覧をとってくる。
+指定したディレクトリの中の一覧をとってくる。再帰しない。
 
 ## walk
 
@@ -33,7 +33,7 @@ public static Stream<Path> find(Path start,
 
 すこし使いにくいけどwalkより効率的。
 
-## line
+## lines
 
 ```java
 public static Stream<String> lines(Path path,
@@ -41,4 +41,4 @@ public static Stream<String> lines(Path path,
                             throws IOException
 ```
 
-ファイルの中身をstreamしてくれる。
+ファイルの中身を行ごとにstreamしてくれる。
