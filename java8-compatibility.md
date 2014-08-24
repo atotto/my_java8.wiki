@@ -1,0 +1,1 @@
+* [Compatibility Guide for JDK 8](http://www.oracle.com/technetwork/java/javase/8-compatibility-guide-2156366.html) [(ja)](http://www.oracle.com/technetwork/jp/java/javase/overview/8-compatibility-guide-2156366-ja.html)
